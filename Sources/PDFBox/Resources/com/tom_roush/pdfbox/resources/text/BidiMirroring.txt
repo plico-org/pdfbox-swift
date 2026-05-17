@@ -1,0 +1,5 @@
+# BidiMirroring subset packaged for PDFBox Swift bootstrap tests.
+0028; 0029 # LEFT PARENTHESIS
+0029; 0028 # RIGHT PARENTHESIS
+003C; 003E # LESS-THAN SIGN
+003E; 003C # GREATER-THAN SIGN

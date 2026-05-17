@@ -1,0 +1,5 @@
+# Scripts subset packaged for PDFBox Swift bootstrap tests.
+0000..001F    ; Common
+0020          ; Common
+0041..005A    ; Latin
+0061..007A    ; Latin

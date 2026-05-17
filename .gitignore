@@ -1,0 +1,10 @@
+.DS_Store
+.build/
+.swiftpm/
+PdfBox-Android/
+DerivedData/
+xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcuserstate
+*.swp

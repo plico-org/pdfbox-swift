@@ -1,0 +1,15 @@
+StartFontMetrics 4.1
+FontName Helvetica
+FullName Helvetica
+FamilyName Helvetica
+Weight Medium
+ItalicAngle 0
+IsFixedPitch false
+FontBBox -166 -225 1000 931
+EncodingScheme AdobeStandardEncoding
+StartCharMetrics 3
+C 32 ; WX 278 ; N space ; B 0 0 0 0 ;
+C 65 ; WX 667 ; N A ; B 14 0 654 718 ;
+C 97 ; WX 556 ; N a ; B 61 -15 516 538 ;
+EndCharMetrics
+EndFontMetrics
